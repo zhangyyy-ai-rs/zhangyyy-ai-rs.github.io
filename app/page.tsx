@@ -158,6 +158,7 @@ const content = {
     ),
     newsTitle: "News",
     news: [
+      { date: "2026.12", dateTime: "2026-12", text: "I received the National Scholarship." },
       {
         date: "2026.11",
         dateTime: "2026-11-19",
@@ -244,7 +245,7 @@ const content = {
       "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "Chinese Conference on Pattern Recognition and Computer Vision (PRCV)",
     ],
-    updated: "Last updated: November 2026",
+    updated: "Last updated: December 2026",
     language: "中文",
     theme: "Toggle dark mode",
   },
@@ -280,6 +281,7 @@ const content = {
     ),
     newsTitle: "动态",
     news: [
+      { date: "2026.12", dateTime: "2026-12", text: "获得国家奖学金。" },
       {
         date: "2026.11",
         dateTime: "2026-11-19",
@@ -365,7 +367,7 @@ const content = {
       "IEEE/CVF 计算机视觉与模式识别会议（CVPR）",
       "中国模式识别与计算机视觉大会（PRCV）",
     ],
-    updated: "最后更新：2026 年 11 月",
+    updated: "最后更新：2026 年 12 月",
     language: "EN",
     theme: "切换深浅色模式",
   },
