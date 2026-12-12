@@ -239,6 +239,7 @@ const content = {
       "Neurocomputing",
       "Image and Vision Computing",
       "Infrared Physics & Technology",
+      "Computers and Electronics in Agriculture",
     ],
     conferenceReviewer: "Conference Reviewer",
     conferenceService: [
@@ -361,6 +362,7 @@ const content = {
       "Neurocomputing",
       "Image and Vision Computing",
       "Infrared Physics & Technology",
+      "Computers and Electronics in Agriculture",
     ],
     conferenceReviewer: "会议审稿人",
     conferenceService: [
