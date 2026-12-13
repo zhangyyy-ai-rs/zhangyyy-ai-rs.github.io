@@ -240,6 +240,7 @@ const content = {
       "Image and Vision Computing",
       "Infrared Physics & Technology",
       "Computers and Electronics in Agriculture",
+      "Aerospace Science and Technology",
     ],
     conferenceReviewer: "Conference Reviewer",
     conferenceService: [
@@ -363,6 +364,7 @@ const content = {
       "Image and Vision Computing",
       "Infrared Physics & Technology",
       "Computers and Electronics in Agriculture",
+      "Aerospace Science and Technology",
     ],
     conferenceReviewer: "会议审稿人",
     conferenceService: [
