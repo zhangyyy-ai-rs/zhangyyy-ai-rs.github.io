@@ -33,8 +33,8 @@ const publications = [
     code: "https://github.com/Da1daidaidai/EarthJev",
   },
   {
-    year: "2026",
-    venue: "arXiv",
+    year: "2027",
+    venue: "ICLR 2027",
     ...gazeEarth,
     authors: (
       <>
@@ -42,7 +42,7 @@ const publications = [
         Yafei Ou, Hongruixuan Chen, Naoto Yokoya
       </>
     ),
-    journal: "arXiv preprint arXiv:2609.31747",
+    journal: "The Fifteenth International Conference on Learning Representations",
     project: "https://zhangyyy-ai-rs.github.io/GazeEarth/",
     code: "https://github.com/zhangyyy-ai-rs/GazeEarth",
   },
@@ -131,6 +131,9 @@ const publications = [
     paper: "https://doi.org/10.1038/s41598-025-98286-4",
   },
 ];
+
+const publicationYears = Array.from(new Set(publications.map((paper) => paper.year)))
+  .sort((a, b) => Number(b) - Number(a));
 
 const content = {
   en: {
@@ -516,7 +519,7 @@ export default function Home() {
             </div>
             <p className="section-note">{t.publicationNote}</p>
             <div className="publication-timeline">
-              {["2026", "2025"].map((year) => (
+              {publicationYears.map((year) => (
                 <div className="publication-year" key={year}>
                   <h3 className="year-label">{year}</h3>
                   <div className="publication-list">
