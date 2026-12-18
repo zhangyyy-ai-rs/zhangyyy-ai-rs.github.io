@@ -4,11 +4,16 @@ import { useEffect, useState } from "react";
 
 type Language = "en" | "zh";
 
-const gazeEarthTitle =
-  "The Earth in One Gaze: Training-Free Active Focus for UHR Remote Sensing Understanding";
+const gazeEarth = {
+  title: "The Earth in One Gaze: Training-Free Active Focus for UHR Remote Sensing Understanding",
+  paper: "https://arxiv.org/abs/2609.31747",
+};
 const iclr2027Papers = [
-  gazeEarthTitle,
-  "When Aggregate AUROC Ranks the Shortcut: Trivial-Axis Headroom in Vision-Language Hallucination Detection",
+  gazeEarth,
+  {
+    title: "When Aggregate AUROC Ranks the Shortcut: Trivial-Axis Headroom in Vision-Language Hallucination Detection",
+    paper: "https://openreview.net/pdf?id=HGN2jtzKg0",
+  },
 ];
 
 const publications = [
@@ -30,7 +35,7 @@ const publications = [
   {
     year: "2026",
     venue: "arXiv",
-    title: gazeEarthTitle,
+    ...gazeEarth,
     authors: (
       <>
         <strong>Yao Zhang*</strong>, Pengyu Dai*, Wei Guo, Jian Liang, Jian Song,
@@ -38,7 +43,6 @@ const publications = [
       </>
     ),
     journal: "arXiv preprint arXiv:2609.31747",
-    paper: "https://arxiv.org/abs/2609.31747",
     project: "https://zhangyyy-ai-rs.github.io/GazeEarth/",
     code: "https://github.com/zhangyyy-ai-rs/GazeEarth",
   },
@@ -489,7 +493,12 @@ export default function Home() {
                     {item.text}
                     {item.papers && (
                       <ul className="news-papers">
-                        {item.papers.map((title) => <li key={title}>{title}</li>)}
+                        {item.papers.map(({ title, paper }) => (
+                          <li key={paper}>
+                            {title}&nbsp;
+                            <a href={paper} target="_blank" rel="noreferrer" aria-label={`${t.paper}: ${title}`}>[link]</a>
+                          </li>
+                        ))}
                       </ul>
                     )}
                   </div>
