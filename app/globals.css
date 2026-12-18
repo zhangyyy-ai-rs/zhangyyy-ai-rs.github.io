@@ -312,6 +312,17 @@ a:hover {
   font-style: italic;
 }
 
+.news-papers {
+  margin: 0.25rem 0 0;
+  padding-left: 1.2em;
+  list-style: disc;
+  overflow-wrap: anywhere;
+}
+
+.news-papers li + li {
+  margin-top: 0.25rem;
+}
+
 .publication-timeline {
   margin-top: 20px;
 }

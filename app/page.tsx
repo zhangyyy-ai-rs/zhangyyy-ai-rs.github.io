@@ -4,6 +4,13 @@ import { useEffect, useState } from "react";
 
 type Language = "en" | "zh";
 
+const gazeEarthTitle =
+  "The Earth in One Gaze: Training-Free Active Focus for UHR Remote Sensing Understanding";
+const iclr2027Papers = [
+  gazeEarthTitle,
+  "When Aggregate AUROC Ranks the Shortcut: Trivial-Axis Headroom in Vision-Language Hallucination Detection",
+];
+
 const publications = [
   {
     year: "2026",
@@ -23,8 +30,7 @@ const publications = [
   {
     year: "2026",
     venue: "arXiv",
-    title:
-      "The Earth in One Gaze: Training-Free Active Focus for UHR Remote Sensing Understanding",
+    title: gazeEarthTitle,
     authors: (
       <>
         <strong>Yao Zhang*</strong>, Pengyu Dai*, Wei Guo, Jian Liang, Jian Song,
@@ -158,6 +164,12 @@ const content = {
     ),
     newsTitle: "News",
     news: [
+      {
+        date: "2026.12",
+        dateTime: "2026-12",
+        text: "Two of our papers have been accepted at ICLR 2027:",
+        papers: iclr2027Papers,
+      },
       { date: "2026.12", dateTime: "2026-12", text: "I received the National Scholarship." },
       {
         date: "2026.11",
@@ -283,6 +295,12 @@ const content = {
     ),
     newsTitle: "动态",
     news: [
+      {
+        date: "2026.12",
+        dateTime: "2026-12",
+        text: "我们的两篇论文被 ICLR 2027 接收：",
+        papers: iclr2027Papers,
+      },
       { date: "2026.12", dateTime: "2026-12", text: "获得国家奖学金。" },
       {
         date: "2026.11",
@@ -467,7 +485,14 @@ export default function Home() {
               {t.news.map((item) => (
                 <div className="news-item" key={`${item.date}-${item.text}`}>
                   <time dateTime={item.dateTime}>{item.date}</time>
-                  <span>{item.text}</span>
+                  <div>
+                    {item.text}
+                    {item.papers && (
+                      <ul className="news-papers">
+                        {item.papers.map((title) => <li key={title}>{title}</li>)}
+                      </ul>
+                    )}
+                  </div>
                 </div>
               ))}
             </div>
