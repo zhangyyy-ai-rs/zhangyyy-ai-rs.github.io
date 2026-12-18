@@ -33,7 +33,7 @@ const publications = [
     code: "https://github.com/Da1daidaidai/EarthJev",
   },
   {
-    year: "2027",
+    year: "2026",
     venue: "ICLR 2027",
     ...gazeEarth,
     authors: (
