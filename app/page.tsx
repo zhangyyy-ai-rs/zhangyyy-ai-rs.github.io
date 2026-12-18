@@ -34,6 +34,7 @@ const publications = [
   },
   {
     year: "2026",
+    venueYear: "2027",
     venue: "ICLR 2027",
     ...gazeEarth,
     authors: (
@@ -534,7 +535,7 @@ export default function Home() {
                           </a>
                         </h3>
                         <p className="authors">{publication.authors}</p>
-                        <p className="journal"><em>{publication.journal}, {publication.year}</em></p>
+                        <p className="journal"><em>{publication.journal}, {publication.venueYear ?? publication.year}</em></p>
                         <div className="paper-links">
                           <a href={publication.paper} target="_blank" rel="noreferrer">{t.paper}</a>
                           {publication.project && <a href={publication.project} target="_blank" rel="noreferrer">{t.project}</a>}
