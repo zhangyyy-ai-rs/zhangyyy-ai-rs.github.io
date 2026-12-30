@@ -261,6 +261,7 @@ const content = {
       "Infrared Physics & Technology",
       "Computers and Electronics in Agriculture",
       "Aerospace Science and Technology",
+      "Digital Signal Processing",
     ],
     conferenceReviewer: "Conference Reviewer",
     conferenceService: [
@@ -391,6 +392,7 @@ const content = {
       "Infrared Physics & Technology",
       "Computers and Electronics in Agriculture",
       "Aerospace Science and Technology",
+      "Digital Signal Processing",
     ],
     conferenceReviewer: "会议审稿人",
     conferenceService: [
